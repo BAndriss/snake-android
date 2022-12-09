@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Snake</string>
+    <string name="startGame">Start Game</string>
+    <string name="game_over">Game Over</string>
+    <string name="point">Score: %1$d</string>
+    <string name="your_name">Your name:</string>
+    <string name="pleaseFill">Please fill this in</string>
+    <string name="save">Save</string>
+    <string name="leaderboard">Leaderboard</string>
+    <string name="back">Back</string>
+    <string name="name">Name</string>
+    <string name="score">Score</string>
+    <string name="settings">Settings</string>
+    <string name="no_accelerometer">This device has no accelerometer.</string>
+    <string name="control">Control:</string>
+    <string-array name="controls">
+        <item>Swipe</item>
+        <item>Tap</item>
+        <item>Accelerometer</item>
+    </string-array>
+</resources>

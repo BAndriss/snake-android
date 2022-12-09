@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Snake</string>
+    <string name="startGame">Spielen</string>
+    <string name="game_over">Spiel ist aus</string>
+    <string name="point">Punkte: %1$d</string>
+    <string name="your_name">Name:</string>
+    <string name="settings">Einstellungen</string>
+    <string name="score">Punkte</string>
+    <string name="name">Name</string>
+    <string name="back">Zurück</string>
+    <string name="leaderboard">Rangliste</string>
+    <string name="pleaseFill">Bitte ausfüllen</string>
+    <string name="save">Speichern</string>
+    <string name="no_accelerometer">Dieses Gerät hat keinen Beschleunigungssensor.</string>
+    <string name="control">Steuerung:</string>
+    <string-array name="controls">
+        <item>Wischen</item>
+        <item>Tippen</item>
+        <item>Beschleunigungssensor</item>
+    </string-array>
+</resources>
